@@ -1,0 +1,135 @@
+{
+ "titulo": "Un día siendo faraón",
+ "subtitulo": "Egipto, 1250 a. C.",
+ "voz": "elevenlabs:nPczCjzI2devNBz1zQrb",
+ "voz_nombre": "Brian (ElevenLabs, Deep, Resonant)",
+ "modelo": "eleven_multilingual_v2",
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.2,
+  "use_speaker_boost": true
+ },
+ "grave": 1.0,
+ "formantes": 1.0,
+ "eq": "suave",
+ "tono": "E",
+ "lineas": [
+  {
+   "escena": "titulo",
+   "texto": "Imagina que es el año mil doscientos cincuenta antes de Cristo.",
+   "sub": "Imagina que es el año 1250 a. C."
+  },
+  {
+   "escena": "titulo",
+   "texto": "Estás en Egipto... y eres el faraón Ramsés segundo.",
+   "sub": "Estás en Egipto… y eres el faraón Ramsés II."
+  },
+  {
+   "escena": "palacio",
+   "texto": "Te despiertas en tu palacio, junto al Nilo. Para tu pueblo no eres un hombre: eres un dios en la Tierra."
+  },
+  {
+   "escena": "ritual",
+   "texto": "Al salir el sol te purificas con agua, como el dios Ra cada amanecer."
+  },
+  {
+   "escena": "ritual",
+   "texto": "Tu deber sagrado es mantener el orden del mundo: la Maat."
+  },
+  {
+   "escena": "visir",
+   "texto": "Después recibe a tu visir, que te informa del estado de las Dos Tierras: cosechas, impuestos y la crecida del Nilo."
+  },
+  {
+   "escena": "obras",
+   "texto": "Ordenas templos gigantescos. En Abu Simbel, cuatro estatuas tuyas de unos veinte metros vigilan el río.",
+   "sub": "Ordenas templos gigantescos. En Abu Simbel, cuatro estatuas tuyas de unos 20 metros vigilan el río."
+  },
+  {
+   "escena": "familia",
+   "texto": "Tienes decenas de esposas... y más de cien hijos. A muchos los sobrevivirás.",
+   "sub": "Tienes decenas de esposas… y más de 100 hijos. A muchos los sobrevivirás."
+  },
+  {
+   "escena": "dato",
+   "texto": "Porque reinarás sesenta y seis años, y celebrarás catorce fiestas Sed: los jubileos del faraón.",
+   "sub": "Porque reinarás 66 años, y celebrarás 14 fiestas Sed: los jubileos del faraón."
+  },
+  {
+   "escena": "tumba",
+   "texto": "Pero hasta un dios muere. Tu tumba ya te espera en el Valle de los Reyes."
+  },
+  {
+   "escena": "paris",
+   "texto": "Y más de tres mil años después, tu momia aterrizará en París..."
+  },
+  {
+   "escena": "paris",
+   "texto": "y será recibida con honores militares de rey."
+  },
+  {
+   "escena": "final",
+   "texto": ""
+  }
+ ],
+ "sonido": {
+  "titulo": {
+   "musica": "intro",
+   "ambiente": [
+    "viento"
+   ]
+  },
+  "palacio": {
+   "musica": "calma",
+   "ambiente": [
+    "pajaros"
+   ]
+  },
+  "ritual": {
+   "musica": "misterio",
+   "ambiente": [
+    "viento"
+   ]
+  },
+  "visir": {
+   "musica": "calma",
+   "ambiente": [
+    "gente_lejos"
+   ]
+  },
+  "obras": {
+   "musica": "pulso",
+   "ambiente": [
+    "viento",
+    "golpes"
+   ]
+  },
+  "familia": {
+   "musica": "alegre",
+   "ambiente": [
+    "gente_lejos"
+   ]
+  },
+  "dato": {
+   "musica": "pulso",
+   "ambiente": []
+  },
+  "tumba": {
+   "musica": "misterio",
+   "ambiente": [
+    "viento"
+   ]
+  },
+  "paris": {
+   "musica": "tension",
+   "ambiente": [
+    "gente"
+   ]
+  },
+  "final": {
+   "musica": "cierre",
+   "ambiente": []
+  }
+ }
+}
