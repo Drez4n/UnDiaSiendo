@@ -1,0 +1,133 @@
+{
+ "titulo": "Un día siendo campesino medieval",
+ "subtitulo": "Inglaterra, año 1300",
+ "voz": "elevenlabs:nPczCjzI2devNBz1zQrb",
+ "voz_nombre": "Brian (ElevenLabs, Deep, Resonant)",
+ "modelo": "eleven_multilingual_v2",
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.2,
+  "use_speaker_boost": true
+ },
+ "grave": 1.0,
+ "formantes": 1.0,
+ "eq": "suave",
+ "tono": "G",
+ "lineas": [
+  {
+   "escena": "titulo",
+   "texto": "Imagina que es el año mil trescientos.",
+   "sub": "Imagina que es el año 1300."
+  },
+  {
+   "escena": "titulo",
+   "texto": "Vives en una aldea de Inglaterra... y eres campesino."
+  },
+  {
+   "escena": "casa",
+   "texto": "Te levantas con el sol, en una casa de una sola sala. El humo del fuego escapa por el techo de paja."
+  },
+  {
+   "escena": "senor",
+   "texto": "Pero tu tiempo no es solo tuyo: dos o tres días a la semana trabajas gratis las tierras de tu señor. Y en la cosecha, más.",
+   "sub": "Pero tu tiempo no es solo tuyo: 2 o 3 días a la semana trabajas gratis las tierras de tu señor. Y en la cosecha, más."
+  },
+  {
+   "escena": "campos",
+   "texto": "Los campos se reparten en tres: uno se siembra en otoño, otro en primavera... y el tercero descansa."
+  },
+  {
+   "escena": "comida",
+   "texto": "Comes potaje de guisantes y pan oscuro, y bebes cerveza: la bebida de todos los días."
+  },
+  {
+   "escena": "diezmo",
+   "texto": "Y de todo lo que cosechas, la décima parte es para la Iglesia: el diezmo."
+  },
+  {
+   "escena": "fiesta",
+   "texto": "Tu único respiro son los días de fiesta: misa, mercado... y baile en la plaza."
+  },
+  {
+   "escena": "noche",
+   "texto": "Al anochecer, rendido, duermes con tu familia sobre un jergón de paja."
+  },
+  {
+   "escena": "reflexion",
+   "texto": "Así vivía la inmensa mayoría de los europeos. La historia recuerda a reyes y caballeros..."
+  },
+  {
+   "escena": "reflexion",
+   "texto": "pero el mundo lo movían tus manos."
+  },
+  {
+   "escena": "final",
+   "texto": ""
+  }
+ ],
+ "sonido": {
+  "titulo": {
+   "musica": "intro",
+   "ambiente": [
+    "pajaros",
+    "viento"
+   ]
+  },
+  "casa": {
+   "musica": "calma",
+   "ambiente": [
+    "lampara"
+   ]
+  },
+  "senor": {
+   "musica": "pulso",
+   "ambiente": [
+    "viento",
+    "cascos"
+   ]
+  },
+  "campos": {
+   "musica": "calma",
+   "ambiente": [
+    "pajaros"
+   ]
+  },
+  "comida": {
+   "musica": "calma",
+   "ambiente": [
+    "lampara"
+   ]
+  },
+  "diezmo": {
+   "musica": "tension",
+   "ambiente": [
+    "viento"
+   ]
+  },
+  "fiesta": {
+   "musica": "alegre",
+   "ambiente": [
+    "gente",
+    "golpes"
+   ]
+  },
+  "noche": {
+   "musica": "misterio",
+   "ambiente": [
+    "grillos",
+    "lampara"
+   ]
+  },
+  "reflexion": {
+   "musica": "pulso",
+   "ambiente": [
+    "viento"
+   ]
+  },
+  "final": {
+   "musica": "cierre",
+   "ambiente": []
+  }
+ }
+}

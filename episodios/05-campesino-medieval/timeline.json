@@ -1,0 +1,961 @@
+{
+ "duracion": 77.026,
+ "titulo": "Un día siendo campesino medieval",
+ "subtitulo": "Inglaterra, año 1300",
+ "escenas": [
+  {
+   "id": "titulo",
+   "ini": 0,
+   "fin": 8.466
+  },
+  {
+   "id": "casa",
+   "ini": 8.466,
+   "fin": 16.532
+  },
+  {
+   "id": "senor",
+   "ini": 16.532,
+   "fin": 26.316
+  },
+  {
+   "id": "campos",
+   "ini": 26.316,
+   "fin": 35.636
+  },
+  {
+   "id": "comida",
+   "ini": 35.636,
+   "fin": 43.145
+  },
+  {
+   "id": "diezmo",
+   "ini": 43.145,
+   "fin": 49.585
+  },
+  {
+   "id": "fiesta",
+   "ini": 49.585,
+   "fin": 56.351
+  },
+  {
+   "id": "noche",
+   "ini": 56.351,
+   "fin": 62.467
+  },
+  {
+   "id": "reflexion",
+   "ini": 62.467,
+   "fin": 72.276
+  },
+  {
+   "id": "final",
+   "ini": 72.276,
+   "fin": 77.026
+  }
+ ],
+ "lineas": [
+  {
+   "escena": "titulo",
+   "texto": "Imagina que es el año mil trescientos.",
+   "sub": "Imagina que es el año 1300.",
+   "ini": 0.6,
+   "fin": 3.711,
+   "palabras": [
+    {
+     "p": "Imagina",
+     "ini": 0.6,
+     "fin": 1.448
+    },
+    {
+     "p": "que",
+     "ini": 1.448,
+     "fin": 1.92
+    },
+    {
+     "p": "es",
+     "ini": 1.92,
+     "fin": 2.297
+    },
+    {
+     "p": "el",
+     "ini": 2.297,
+     "fin": 2.674
+    },
+    {
+     "p": "año",
+     "ini": 2.674,
+     "fin": 3.145
+    },
+    {
+     "p": "1300.",
+     "ini": 3.145,
+     "fin": 3.711
+    }
+   ]
+  },
+  {
+   "escena": "titulo",
+   "texto": "Vives en una aldea de Inglaterra... y eres campesino.",
+   "ini": 4.061,
+   "fin": 7.916,
+   "palabras": [
+    {
+     "p": "Vives",
+     "ini": 4.061,
+     "fin": 4.444
+    },
+    {
+     "p": "en",
+     "ini": 4.514,
+     "fin": 4.572
+    },
+    {
+     "p": "una",
+     "ini": 4.653,
+     "fin": 4.804
+    },
+    {
+     "p": "aldea",
+     "ini": 4.827,
+     "fin": 5.176
+    },
+    {
+     "p": "de",
+     "ini": 5.222,
+     "fin": 5.268
+    },
+    {
+     "p": "Inglaterra…",
+     "ini": 5.292,
+     "fin": 6.174
+    },
+    {
+     "p": "y",
+     "ini": 6.499,
+     "fin": 6.557
+    },
+    {
+     "p": "eres",
+     "ini": 6.627,
+     "fin": 6.789
+    },
+    {
+     "p": "campesino.",
+     "ini": 6.847,
+     "fin": 7.916
+    }
+   ]
+  },
+  {
+   "escena": "casa",
+   "texto": "Te levantas con el sol, en una casa de una sola sala. El humo del fuego escapa por el techo de paja.",
+   "ini": 9.016,
+   "fin": 15.982,
+   "palabras": [
+    {
+     "p": "Te",
+     "ini": 9.016,
+     "fin": 9.167
+    },
+    {
+     "p": "levantas",
+     "ini": 9.202,
+     "fin": 9.608
+    },
+    {
+     "p": "con",
+     "ini": 9.666,
+     "fin": 9.794
+    },
+    {
+     "p": "el",
+     "ini": 9.852,
+     "fin": 9.922
+    },
+    {
+     "p": "sol,",
+     "ini": 10.014,
+     "fin": 10.607
+    },
+    {
+     "p": "en",
+     "ini": 10.757,
+     "fin": 10.874
+    },
+    {
+     "p": "una",
+     "ini": 10.955,
+     "fin": 11.094
+    },
+    {
+     "p": "casa",
+     "ini": 11.152,
+     "fin": 11.431
+    },
+    {
+     "p": "de",
+     "ini": 11.489,
+     "fin": 11.535
+    },
+    {
+     "p": "una",
+     "ini": 11.57,
+     "fin": 11.71
+    },
+    {
+     "p": "sola",
+     "ini": 11.768,
+     "fin": 12.0
+    },
+    {
+     "p": "sala.",
+     "ini": 12.046,
+     "fin": 12.522
+    },
+    {
+     "p": "El",
+     "ini": 12.905,
+     "fin": 13.091
+    },
+    {
+     "p": "humo",
+     "ini": 13.149,
+     "fin": 13.3
+    },
+    {
+     "p": "del",
+     "ini": 13.347,
+     "fin": 13.463
+    },
+    {
+     "p": "fuego",
+     "ini": 13.532,
+     "fin": 13.834
+    },
+    {
+     "p": "escapa",
+     "ini": 13.857,
+     "fin": 14.229
+    },
+    {
+     "p": "por",
+     "ini": 14.275,
+     "fin": 14.415
+    },
+    {
+     "p": "el",
+     "ini": 14.449,
+     "fin": 14.508
+    },
+    {
+     "p": "techo",
+     "ini": 14.589,
+     "fin": 14.821
+    },
+    {
+     "p": "de",
+     "ini": 14.867,
+     "fin": 14.937
+    },
+    {
+     "p": "paja.",
+     "ini": 14.995,
+     "fin": 15.982
+    }
+   ]
+  },
+  {
+   "escena": "senor",
+   "texto": "Pero tu tiempo no es solo tuyo: dos o tres días a la semana trabajas gratis las tierras de tu señor. Y en la cosecha, más.",
+   "sub": "Pero tu tiempo no es solo tuyo: 2 o 3 días a la semana trabajas gratis las tierras de tu señor. Y en la cosecha, más.",
+   "ini": 17.082,
+   "fin": 25.766,
+   "palabras": [
+    {
+     "p": "Pero",
+     "ini": 17.082,
+     "fin": 17.349
+    },
+    {
+     "p": "tu",
+     "ini": 17.395,
+     "fin": 17.477
+    },
+    {
+     "p": "tiempo",
+     "ini": 17.546,
+     "fin": 17.871
+    },
+    {
+     "p": "no",
+     "ini": 17.93,
+     "fin": 18.011
+    },
+    {
+     "p": "es",
+     "ini": 18.046,
+     "fin": 18.092
+    },
+    {
+     "p": "solo",
+     "ini": 18.127,
+     "fin": 18.371
+    },
+    {
+     "p": "tuyo:",
+     "ini": 18.429,
+     "fin": 18.94
+    },
+    {
+     "p": "2",
+     "ini": 19.183,
+     "fin": 19.404
+    },
+    {
+     "p": "o",
+     "ini": 19.474,
+     "fin": 19.497
+    },
+    {
+     "p": "3",
+     "ini": 19.555,
+     "fin": 19.787
+    },
+    {
+     "p": "días",
+     "ini": 19.845,
+     "fin": 20.112
+    },
+    {
+     "p": "a",
+     "ini": 20.182,
+     "fin": 20.205
+    },
+    {
+     "p": "la",
+     "ini": 20.252,
+     "fin": 20.31
+    },
+    {
+     "p": "semana",
+     "ini": 20.356,
+     "fin": 20.832
+    },
+    {
+     "p": "trabajas",
+     "ini": 21.041,
+     "fin": 21.563
+    },
+    {
+     "p": "gratis",
+     "ini": 21.61,
+     "fin": 21.993
+    },
+    {
+     "p": "las",
+     "ini": 22.028,
+     "fin": 22.156
+    },
+    {
+     "p": "tierras",
+     "ini": 22.214,
+     "fin": 22.504
+    },
+    {
+     "p": "de",
+     "ini": 22.539,
+     "fin": 22.585
+    },
+    {
+     "p": "tu",
+     "ini": 22.632,
+     "fin": 22.724
+    },
+    {
+     "p": "señor.",
+     "ini": 22.771,
+     "fin": 23.27
+    },
+    {
+     "p": "Y",
+     "ini": 23.653,
+     "fin": 23.735
+    },
+    {
+     "p": "en",
+     "ini": 23.804,
+     "fin": 23.851
+    },
+    {
+     "p": "la",
+     "ini": 23.909,
+     "fin": 23.967
+    },
+    {
+     "p": "cosecha,",
+     "ini": 24.025,
+     "fin": 24.733
+    },
+    {
+     "p": "más.",
+     "ini": 24.826,
+     "fin": 25.766
+    }
+   ]
+  },
+  {
+   "escena": "campos",
+   "texto": "Los campos se reparten en tres: uno se siembra en otoño, otro en primavera... y el tercero descansa.",
+   "ini": 26.866,
+   "fin": 35.086,
+   "palabras": [
+    {
+     "p": "Los",
+     "ini": 26.866,
+     "fin": 27.075
+    },
+    {
+     "p": "campos",
+     "ini": 27.145,
+     "fin": 27.528
+    },
+    {
+     "p": "se",
+     "ini": 27.551,
+     "fin": 27.632
+    },
+    {
+     "p": "reparten",
+     "ini": 27.714,
+     "fin": 28.201
+    },
+    {
+     "p": "en",
+     "ini": 28.259,
+     "fin": 28.329
+    },
+    {
+     "p": "tres:",
+     "ini": 28.399,
+     "fin": 28.967
+    },
+    {
+     "p": "uno",
+     "ini": 29.409,
+     "fin": 29.594
+    },
+    {
+     "p": "se",
+     "ini": 29.652,
+     "fin": 29.745
+    },
+    {
+     "p": "siembra",
+     "ini": 29.792,
+     "fin": 30.152
+    },
+    {
+     "p": "en",
+     "ini": 30.175,
+     "fin": 30.233
+    },
+    {
+     "p": "otoño,",
+     "ini": 30.303,
+     "fin": 30.964
+    },
+    {
+     "p": "otro",
+     "ini": 31.289,
+     "fin": 31.556
+    },
+    {
+     "p": "en",
+     "ini": 31.58,
+     "fin": 31.626
+    },
+    {
+     "p": "primavera…",
+     "ini": 31.661,
+     "fin": 32.416
+    },
+    {
+     "p": "y",
+     "ini": 32.857,
+     "fin": 32.938
+    },
+    {
+     "p": "el",
+     "ini": 32.996,
+     "fin": 33.066
+    },
+    {
+     "p": "tercero",
+     "ini": 33.147,
+     "fin": 33.611
+    },
+    {
+     "p": "descansa.",
+     "ini": 33.658,
+     "fin": 35.086
+    }
+   ]
+  },
+  {
+   "escena": "comida",
+   "texto": "Comes potaje de guisantes y pan oscuro, y bebes cerveza: la bebida de todos los días.",
+   "ini": 36.186,
+   "fin": 42.595,
+   "palabras": [
+    {
+     "p": "Comes",
+     "ini": 36.186,
+     "fin": 36.523
+    },
+    {
+     "p": "potaje",
+     "ini": 36.592,
+     "fin": 37.022
+    },
+    {
+     "p": "de",
+     "ini": 37.08,
+     "fin": 37.15
+    },
+    {
+     "p": "guisantes",
+     "ini": 37.184,
+     "fin": 37.707
+    },
+    {
+     "p": "y",
+     "ini": 37.753,
+     "fin": 37.788
+    },
+    {
+     "p": "pan",
+     "ini": 37.846,
+     "fin": 37.986
+    },
+    {
+     "p": "oscuro,",
+     "ini": 38.032,
+     "fin": 38.612
+    },
+    {
+     "p": "y",
+     "ini": 38.821,
+     "fin": 38.903
+    },
+    {
+     "p": "bebes",
+     "ini": 38.972,
+     "fin": 39.251
+    },
+    {
+     "p": "cerveza:",
+     "ini": 39.274,
+     "fin": 40.006
+    },
+    {
+     "p": "la",
+     "ini": 40.389,
+     "fin": 40.505
+    },
+    {
+     "p": "bebida",
+     "ini": 40.563,
+     "fin": 40.993
+    },
+    {
+     "p": "de",
+     "ini": 41.062,
+     "fin": 41.143
+    },
+    {
+     "p": "todos",
+     "ini": 41.26,
+     "fin": 41.573
+    },
+    {
+     "p": "los",
+     "ini": 41.596,
+     "fin": 41.736
+    },
+    {
+     "p": "días.",
+     "ini": 41.759,
+     "fin": 42.595
+    }
+   ]
+  },
+  {
+   "escena": "diezmo",
+   "texto": "Y de todo lo que cosechas, la décima parte es para la Iglesia: el diezmo.",
+   "ini": 43.695,
+   "fin": 49.035,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 43.695,
+     "fin": 43.823
+    },
+    {
+     "p": "de",
+     "ini": 43.939,
+     "fin": 43.997
+    },
+    {
+     "p": "todo",
+     "ini": 44.078,
+     "fin": 44.299
+    },
+    {
+     "p": "lo",
+     "ini": 44.345,
+     "fin": 44.426
+    },
+    {
+     "p": "que",
+     "ini": 44.473,
+     "fin": 44.554
+    },
+    {
+     "p": "cosechas,",
+     "ini": 44.612,
+     "fin": 45.344
+    },
+    {
+     "p": "la",
+     "ini": 45.471,
+     "fin": 45.576
+    },
+    {
+     "p": "décima",
+     "ini": 45.622,
+     "fin": 45.959
+    },
+    {
+     "p": "parte",
+     "ini": 46.017,
+     "fin": 46.354
+    },
+    {
+     "p": "es",
+     "ini": 46.4,
+     "fin": 46.47
+    },
+    {
+     "p": "para",
+     "ini": 46.528,
+     "fin": 46.69
+    },
+    {
+     "p": "la",
+     "ini": 46.737,
+     "fin": 46.783
+    },
+    {
+     "p": "Iglesia:",
+     "ini": 46.806,
+     "fin": 47.387
+    },
+    {
+     "p": "el",
+     "ini": 47.77,
+     "fin": 47.921
+    },
+    {
+     "p": "diezmo.",
+     "ini": 47.991,
+     "fin": 49.036
+    }
+   ]
+  },
+  {
+   "escena": "fiesta",
+   "texto": "Tu único respiro son los días de fiesta: misa, mercado... y baile en la plaza.",
+   "ini": 50.135,
+   "fin": 55.801,
+   "palabras": [
+    {
+     "p": "Tu",
+     "ini": 50.135,
+     "fin": 50.298
+    },
+    {
+     "p": "único",
+     "ini": 50.367,
+     "fin": 50.692
+    },
+    {
+     "p": "respiro",
+     "ini": 50.774,
+     "fin": 51.261
+    },
+    {
+     "p": "son",
+     "ini": 51.319,
+     "fin": 51.447
+    },
+    {
+     "p": "los",
+     "ini": 51.47,
+     "fin": 51.586
+    },
+    {
+     "p": "días",
+     "ini": 51.621,
+     "fin": 51.818
+    },
+    {
+     "p": "de",
+     "ini": 51.842,
+     "fin": 51.888
+    },
+    {
+     "p": "fiesta:",
+     "ini": 51.946,
+     "fin": 52.503
+    },
+    {
+     "p": "misa,",
+     "ini": 52.585,
+     "fin": 53.154
+    },
+    {
+     "p": "mercado…",
+     "ini": 53.223,
+     "fin": 53.978
+    },
+    {
+     "p": "y",
+     "ini": 54.361,
+     "fin": 54.454
+    },
+    {
+     "p": "baile",
+     "ini": 54.535,
+     "fin": 54.814
+    },
+    {
+     "p": "en",
+     "ini": 54.837,
+     "fin": 54.883
+    },
+    {
+     "p": "la",
+     "ini": 54.93,
+     "fin": 55.0
+    },
+    {
+     "p": "plaza.",
+     "ini": 55.034,
+     "fin": 55.801
+    }
+   ]
+  },
+  {
+   "escena": "noche",
+   "texto": "Al anochecer, rendido, duermes con tu familia sobre un jergón de paja.",
+   "ini": 56.901,
+   "fin": 61.917,
+   "palabras": [
+    {
+     "p": "Al",
+     "ini": 56.901,
+     "fin": 57.075
+    },
+    {
+     "p": "anochecer,",
+     "ini": 57.122,
+     "fin": 57.783
+    },
+    {
+     "p": "rendido,",
+     "ini": 57.958,
+     "fin": 58.735
+    },
+    {
+     "p": "duermes",
+     "ini": 58.944,
+     "fin": 59.316
+    },
+    {
+     "p": "con",
+     "ini": 59.374,
+     "fin": 59.49
+    },
+    {
+     "p": "tu",
+     "ini": 59.536,
+     "fin": 59.606
+    },
+    {
+     "p": "familia",
+     "ini": 59.676,
+     "fin": 60.117
+    },
+    {
+     "p": "sobre",
+     "ini": 60.175,
+     "fin": 60.396
+    },
+    {
+     "p": "un",
+     "ini": 60.43,
+     "fin": 60.488
+    },
+    {
+     "p": "jergón",
+     "ini": 60.535,
+     "fin": 60.848
+    },
+    {
+     "p": "de",
+     "ini": 60.906,
+     "fin": 60.964
+    },
+    {
+     "p": "paja.",
+     "ini": 61.023,
+     "fin": 61.917
+    }
+   ]
+  },
+  {
+   "escena": "reflexion",
+   "texto": "Así vivía la inmensa mayoría de los europeos. La historia recuerda a reyes y caballeros...",
+   "ini": 63.017,
+   "fin": 69.286,
+   "palabras": [
+    {
+     "p": "Así",
+     "ini": 63.017,
+     "fin": 63.4
+    },
+    {
+     "p": "vivía",
+     "ini": 63.47,
+     "fin": 63.818
+    },
+    {
+     "p": "la",
+     "ini": 63.876,
+     "fin": 63.934
+    },
+    {
+     "p": "inmensa",
+     "ini": 63.969,
+     "fin": 64.41
+    },
+    {
+     "p": "mayoría",
+     "ini": 64.457,
+     "fin": 64.851
+    },
+    {
+     "p": "de",
+     "ini": 64.886,
+     "fin": 64.944
+    },
+    {
+     "p": "los",
+     "ini": 64.967,
+     "fin": 65.084
+    },
+    {
+     "p": "europeos.",
+     "ini": 65.13,
+     "fin": 65.85
+    },
+    {
+     "p": "La",
+     "ini": 66.291,
+     "fin": 66.396
+    },
+    {
+     "p": "historia",
+     "ini": 66.419,
+     "fin": 66.813
+    },
+    {
+     "p": "recuerda",
+     "ini": 66.883,
+     "fin": 67.359
+    },
+    {
+     "p": "a",
+     "ini": 67.382,
+     "fin": 67.406
+    },
+    {
+     "p": "reyes",
+     "ini": 67.522,
+     "fin": 67.87
+    },
+    {
+     "p": "y",
+     "ini": 67.94,
+     "fin": 67.963
+    },
+    {
+     "p": "caballeros…",
+     "ini": 68.021,
+     "fin": 69.286
+    }
+   ]
+  },
+  {
+   "escena": "reflexion",
+   "texto": "pero el mundo lo movían tus manos.",
+   "ini": 69.636,
+   "fin": 71.726,
+   "palabras": [
+    {
+     "p": "pero",
+     "ini": 69.636,
+     "fin": 69.868
+    },
+    {
+     "p": "el",
+     "ini": 69.891,
+     "fin": 69.961
+    },
+    {
+     "p": "mundo",
+     "ini": 70.031,
+     "fin": 70.298
+    },
+    {
+     "p": "lo",
+     "ini": 70.356,
+     "fin": 70.425
+    },
+    {
+     "p": "movían",
+     "ini": 70.472,
+     "fin": 70.785
+    },
+    {
+     "p": "tus",
+     "ini": 70.843,
+     "fin": 70.983
+    },
+    {
+     "p": "manos.",
+     "ini": 71.041,
+     "fin": 71.726
+    }
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "",
+   "ini": 72.82575963718821,
+   "fin": 76.82575963718821,
+   "palabras": []
+  }
+ ]
+}
