@@ -11,7 +11,7 @@ lo produce y cambia su estado a `programado AAAA-MM-DD`. Cuando queden menos de 
 | 3 | Vikingo en el año 900 — aldea nórdica, trabajo, navegar, vida de guerrero | 03-vikingo | programado 2026-11-29 |
 | 4 | Faraón en el antiguo Egipto — lujos, responsabilidades, ceremonias y decisiones | 04-faraon | programado 2026-11-30 |
 | 5 | Campesino en la Edad Media — del amanecer en el campo al final del día en la aldea | 05-campesino-medieval | programado 2026-12-01 |
-| 6 | Pirata en el Caribe (1715) — a bordo, la tripulación, un día en alta mar | 06-pirata-caribe | pendiente |
+| 6 | Pirata en el Caribe (1715) — a bordo, la tripulación, un día en alta mar | 06-pirata-caribe | programado 2026-12-02 |
 | 7 | Caballero medieval — entrenamiento, armadura, torneos, vida en el castillo | 07-caballero-medieval | pendiente |
 | 8 | Samurái en el Japón feudal (1600) — costumbres, entrenamiento, disciplina | 08-samurai | pendiente |
 | 9 | Constructor de las pirámides de Egipto — el trabajo, dónde vivían, cómo se organizaba | 09-constructor-piramides | pendiente |
