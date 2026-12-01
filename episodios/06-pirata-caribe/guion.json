@@ -1,0 +1,125 @@
+{
+ "titulo": "Un día siendo pirata en el Caribe",
+ "subtitulo": "Año 1715",
+ "voz": "elevenlabs:nPczCjzI2devNBz1zQrb",
+ "voz_nombre": "Brian (ElevenLabs, Deep, Resonant)",
+ "modelo": "eleven_multilingual_v2",
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.2,
+  "use_speaker_boost": true
+ },
+ "grave": 1.0,
+ "formantes": 1.0,
+ "eq": "suave",
+ "tono": "D",
+ "lineas": [
+  {
+   "escena": "titulo",
+   "texto": "Imagina que es el año mil setecientos quince.",
+   "sub": "Imagina que es el año 1715."
+  },
+  {
+   "escena": "titulo",
+   "texto": "Navegas por el Caribe... y eres pirata."
+  },
+  {
+   "escena": "cubierta",
+   "texto": "Al amanecer, la campana marca tu guardia: achicas agua, remiendas velas y frotas la cubierta."
+  },
+  {
+   "escena": "comida",
+   "texto": "Comes galleta dura como una piedra y carne salada, y bebes ron con agua y azúcar."
+  },
+  {
+   "escena": "codigo",
+   "texto": "Pero en este barco no manda ningún rey. Firmáis un código, votáis a vuestro capitán... y podéis destituirlo."
+  },
+  {
+   "escena": "reparto",
+   "texto": "El botín se reparte: el capitán y el intendente cobran dos partes. Tú, una."
+  },
+  {
+   "escena": "seguro",
+   "texto": "Y si pierdes un brazo o una pierna, el código te paga ochocientas piezas de a ocho.",
+   "sub": "Y si pierdes un brazo o una pierna, el código te paga 800 piezas de a ocho."
+  },
+  {
+   "escena": "flota",
+   "texto": "Este verano, un huracán ha hundido frente a Florida la flota española del tesoro: once barcos cargados de plata."
+  },
+  {
+   "escena": "saqueo",
+   "texto": "Y los piratas acuden a robar lo que los españoles intentan rescatar del mar."
+  },
+  {
+   "escena": "saqueo",
+   "texto": "La edad de oro de la piratería acaba de empezar... y tú estás en primera fila."
+  },
+  {
+   "escena": "final",
+   "texto": ""
+  }
+ ],
+ "sonido": {
+  "titulo": {
+   "musica": "intro",
+   "ambiente": [
+    "olas",
+    "viento"
+   ]
+  },
+  "cubierta": {
+   "musica": "pulso",
+   "ambiente": [
+    "olas",
+    "golpes"
+   ]
+  },
+  "comida": {
+   "musica": "calma",
+   "ambiente": [
+    "olas"
+   ]
+  },
+  "codigo": {
+   "musica": "tension",
+   "ambiente": [
+    "gente"
+   ]
+  },
+  "reparto": {
+   "musica": "alegre",
+   "ambiente": [
+    "monedas",
+    "gente"
+   ]
+  },
+  "seguro": {
+   "musica": "pulso",
+   "ambiente": [
+    "monedas"
+   ]
+  },
+  "flota": {
+   "musica": "tension",
+   "ambiente": [
+    "temblor",
+    "viento",
+    "olas"
+   ]
+  },
+  "saqueo": {
+   "musica": "pulso",
+   "ambiente": [
+    "olas",
+    "gente_lejos"
+   ]
+  },
+  "final": {
+   "musica": "cierre",
+   "ambiente": []
+  }
+ }
+}

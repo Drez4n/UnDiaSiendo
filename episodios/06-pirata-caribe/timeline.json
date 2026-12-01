@@ -1,0 +1,853 @@
+{
+ "duracion": 70.121,
+ "titulo": "Un día siendo pirata en el Caribe",
+ "subtitulo": "Año 1715",
+ "escenas": [
+  {
+   "id": "titulo",
+   "ini": 0,
+   "fin": 7.769
+  },
+  {
+   "id": "cubierta",
+   "ini": 7.769,
+   "fin": 16.253
+  },
+  {
+   "id": "comida",
+   "ini": 16.253,
+   "fin": 23.298
+  },
+  {
+   "id": "codigo",
+   "ini": 23.298,
+   "fin": 32.246
+  },
+  {
+   "id": "reparto",
+   "ini": 32.246,
+   "fin": 39.151
+  },
+  {
+   "id": "seguro",
+   "ini": 39.151,
+   "fin": 45.127
+  },
+  {
+   "id": "flota",
+   "ini": 45.127,
+   "fin": 53.75
+  },
+  {
+   "id": "saqueo",
+   "ini": 53.75,
+   "fin": 65.371
+  },
+  {
+   "id": "final",
+   "ini": 65.371,
+   "fin": 70.121
+  }
+ ],
+ "lineas": [
+  {
+   "escena": "titulo",
+   "texto": "Imagina que es el año mil setecientos quince.",
+   "sub": "Imagina que es el año 1715.",
+   "ini": 0.6,
+   "fin": 3.665,
+   "palabras": [
+    {
+     "p": "Imagina",
+     "ini": 0.6,
+     "fin": 1.436
+    },
+    {
+     "p": "que",
+     "ini": 1.436,
+     "fin": 1.9
+    },
+    {
+     "p": "es",
+     "ini": 1.9,
+     "fin": 2.272
+    },
+    {
+     "p": "el",
+     "ini": 2.272,
+     "fin": 2.643
+    },
+    {
+     "p": "año",
+     "ini": 2.643,
+     "fin": 3.108
+    },
+    {
+     "p": "1715.",
+     "ini": 3.108,
+     "fin": 3.665
+    }
+   ]
+  },
+  {
+   "escena": "titulo",
+   "texto": "Navegas por el Caribe... y eres pirata.",
+   "ini": 4.015,
+   "fin": 7.219,
+   "palabras": [
+    {
+     "p": "Navegas",
+     "ini": 4.015,
+     "fin": 4.537
+    },
+    {
+     "p": "por",
+     "ini": 4.595,
+     "fin": 4.723
+    },
+    {
+     "p": "el",
+     "ini": 4.77,
+     "fin": 4.816
+    },
+    {
+     "p": "Caribe…",
+     "ini": 4.886,
+     "fin": 5.559
+    },
+    {
+     "p": "y",
+     "ini": 5.838,
+     "fin": 5.896
+    },
+    {
+     "p": "eres",
+     "ini": 5.954,
+     "fin": 6.105
+    },
+    {
+     "p": "pirata.",
+     "ini": 6.163,
+     "fin": 7.219
+    }
+   ]
+  },
+  {
+   "escena": "cubierta",
+   "texto": "Al amanecer, la campana marca tu guardia: achicas agua, remiendas velas y frotas la cubierta.",
+   "ini": 8.319,
+   "fin": 15.703,
+   "palabras": [
+    {
+     "p": "Al",
+     "ini": 8.319,
+     "fin": 8.493
+    },
+    {
+     "p": "amanecer,",
+     "ini": 8.54,
+     "fin": 9.306
+    },
+    {
+     "p": "la",
+     "ini": 9.48,
+     "fin": 9.573
+    },
+    {
+     "p": "campana",
+     "ini": 9.631,
+     "fin": 10.026
+    },
+    {
+     "p": "marca",
+     "ini": 10.107,
+     "fin": 10.397
+    },
+    {
+     "p": "tu",
+     "ini": 10.444,
+     "fin": 10.537
+    },
+    {
+     "p": "guardia:",
+     "ini": 10.583,
+     "fin": 11.152
+    },
+    {
+     "p": "achicas",
+     "ini": 11.43,
+     "fin": 11.976
+    },
+    {
+     "p": "agua,",
+     "ini": 12.092,
+     "fin": 12.545
+    },
+    {
+     "p": "remiendas",
+     "ini": 12.789,
+     "fin": 13.253
+    },
+    {
+     "p": "velas",
+     "ini": 13.323,
+     "fin": 13.706
+    },
+    {
+     "p": "y",
+     "ini": 13.822,
+     "fin": 13.869
+    },
+    {
+     "p": "frotas",
+     "ini": 13.985,
+     "fin": 14.321
+    },
+    {
+     "p": "la",
+     "ini": 14.356,
+     "fin": 14.403
+    },
+    {
+     "p": "cubierta.",
+     "ini": 14.449,
+     "fin": 15.703
+    }
+   ]
+  },
+  {
+   "escena": "comida",
+   "texto": "Comes galleta dura como una piedra y carne salada, y bebes ron con agua y azúcar.",
+   "ini": 16.803,
+   "fin": 22.748,
+   "palabras": [
+    {
+     "p": "Comes",
+     "ini": 16.803,
+     "fin": 17.151
+    },
+    {
+     "p": "galleta",
+     "ini": 17.209,
+     "fin": 17.639
+    },
+    {
+     "p": "dura",
+     "ini": 17.685,
+     "fin": 17.883
+    },
+    {
+     "p": "como",
+     "ini": 17.929,
+     "fin": 18.103
+    },
+    {
+     "p": "una",
+     "ini": 18.15,
+     "fin": 18.289
+    },
+    {
+     "p": "piedra",
+     "ini": 18.347,
+     "fin": 18.765
+    },
+    {
+     "p": "y",
+     "ini": 18.974,
+     "fin": 19.067
+    },
+    {
+     "p": "carne",
+     "ini": 19.183,
+     "fin": 19.473
+    },
+    {
+     "p": "salada,",
+     "ini": 19.52,
+     "fin": 20.112
+    },
+    {
+     "p": "y",
+     "ini": 20.356,
+     "fin": 20.437
+    },
+    {
+     "p": "bebes",
+     "ini": 20.53,
+     "fin": 20.843
+    },
+    {
+     "p": "ron",
+     "ini": 20.994,
+     "fin": 21.215
+    },
+    {
+     "p": "con",
+     "ini": 21.273,
+     "fin": 21.424
+    },
+    {
+     "p": "agua",
+     "ini": 21.505,
+     "fin": 21.691
+    },
+    {
+     "p": "y",
+     "ini": 21.737,
+     "fin": 21.76
+    },
+    {
+     "p": "azúcar.",
+     "ini": 21.795,
+     "fin": 22.747
+    }
+   ]
+  },
+  {
+   "escena": "codigo",
+   "texto": "Pero en este barco no manda ningún rey. Firmáis un código, votáis a vuestro capitán... y podéis destituirlo.",
+   "ini": 23.848,
+   "fin": 31.696,
+   "palabras": [
+    {
+     "p": "Pero",
+     "ini": 23.848,
+     "fin": 24.092
+    },
+    {
+     "p": "en",
+     "ini": 24.127,
+     "fin": 24.173
+    },
+    {
+     "p": "este",
+     "ini": 24.243,
+     "fin": 24.44
+    },
+    {
+     "p": "barco",
+     "ini": 24.487,
+     "fin": 24.823
+    },
+    {
+     "p": "no",
+     "ini": 24.893,
+     "fin": 24.986
+    },
+    {
+     "p": "manda",
+     "ini": 25.055,
+     "fin": 25.322
+    },
+    {
+     "p": "ningún",
+     "ini": 25.369,
+     "fin": 25.682
+    },
+    {
+     "p": "rey.",
+     "ini": 25.775,
+     "fin": 26.17
+    },
+    {
+     "p": "Firmáis",
+     "ini": 26.611,
+     "fin": 27.076
+    },
+    {
+     "p": "un",
+     "ini": 27.168,
+     "fin": 27.238
+    },
+    {
+     "p": "código,",
+     "ini": 27.308,
+     "fin": 27.911
+    },
+    {
+     "p": "votáis",
+     "ini": 28.062,
+     "fin": 28.527
+    },
+    {
+     "p": "a",
+     "ini": 28.608,
+     "fin": 28.631
+    },
+    {
+     "p": "vuestro",
+     "ini": 28.666,
+     "fin": 28.945
+    },
+    {
+     "p": "capitán…",
+     "ini": 28.991,
+     "fin": 29.688
+    },
+    {
+     "p": "y",
+     "ini": 30.013,
+     "fin": 30.106
+    },
+    {
+     "p": "podéis",
+     "ini": 30.187,
+     "fin": 30.512
+    },
+    {
+     "p": "destituirlo.",
+     "ini": 30.535,
+     "fin": 31.696
+    }
+   ]
+  },
+  {
+   "escena": "reparto",
+   "texto": "El botín se reparte: el capitán y el intendente cobran dos partes. Tú, una.",
+   "ini": 32.796,
+   "fin": 38.601,
+   "palabras": [
+    {
+     "p": "El",
+     "ini": 32.796,
+     "fin": 32.97
+    },
+    {
+     "p": "botín",
+     "ini": 33.028,
+     "fin": 33.295
+    },
+    {
+     "p": "se",
+     "ini": 33.33,
+     "fin": 33.4
+    },
+    {
+     "p": "reparte:",
+     "ini": 33.458,
+     "fin": 34.096
+    },
+    {
+     "p": "el",
+     "ini": 34.305,
+     "fin": 34.41
+    },
+    {
+     "p": "capitán",
+     "ini": 34.468,
+     "fin": 34.909
+    },
+    {
+     "p": "y",
+     "ini": 34.955,
+     "fin": 34.979
+    },
+    {
+     "p": "el",
+     "ini": 35.002,
+     "fin": 35.06
+    },
+    {
+     "p": "intendente",
+     "ini": 35.118,
+     "fin": 35.652
+    },
+    {
+     "p": "cobran",
+     "ini": 35.71,
+     "fin": 35.966
+    },
+    {
+     "p": "dos",
+     "ini": 36.0,
+     "fin": 36.128
+    },
+    {
+     "p": "partes.",
+     "ini": 36.198,
+     "fin": 36.778
+    },
+    {
+     "p": "Tú,",
+     "ini": 37.103,
+     "fin": 37.603
+    },
+    {
+     "p": "una.",
+     "ini": 37.777,
+     "fin": 38.601
+    }
+   ]
+  },
+  {
+   "escena": "seguro",
+   "texto": "Y si pierdes un brazo o una pierna, el código te paga ochocientas piezas de a ocho.",
+   "sub": "Y si pierdes un brazo o una pierna, el código te paga 800 piezas de a ocho.",
+   "ini": 39.701,
+   "fin": 44.577,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 39.701,
+     "fin": 39.829
+    },
+    {
+     "p": "si",
+     "ini": 39.91,
+     "fin": 39.991
+    },
+    {
+     "p": "pierdes",
+     "ini": 40.049,
+     "fin": 40.374
+    },
+    {
+     "p": "un",
+     "ini": 40.49,
+     "fin": 40.56
+    },
+    {
+     "p": "brazo",
+     "ini": 40.607,
+     "fin": 40.966
+    },
+    {
+     "p": "o",
+     "ini": 41.001,
+     "fin": 41.025
+    },
+    {
+     "p": "una",
+     "ini": 41.141,
+     "fin": 41.292
+    },
+    {
+     "p": "pierna,",
+     "ini": 41.35,
+     "fin": 41.791
+    },
+    {
+     "p": "el",
+     "ini": 41.849,
+     "fin": 41.953
+    },
+    {
+     "p": "código",
+     "ini": 42.023,
+     "fin": 42.302
+    },
+    {
+     "p": "te",
+     "ini": 42.348,
+     "fin": 42.418
+    },
+    {
+     "p": "paga",
+     "ini": 42.476,
+     "fin": 42.696
+    },
+    {
+     "p": "800",
+     "ini": 42.743,
+     "fin": 43.288
+    },
+    {
+     "p": "piezas",
+     "ini": 43.347,
+     "fin": 43.695
+    },
+    {
+     "p": "de",
+     "ini": 43.73,
+     "fin": 43.788
+    },
+    {
+     "p": "a",
+     "ini": 43.834,
+     "fin": 43.857
+    },
+    {
+     "p": "ocho.",
+     "ini": 43.904,
+     "fin": 44.577
+    }
+   ]
+  },
+  {
+   "escena": "flota",
+   "texto": "Este verano, un huracán ha hundido frente a Florida la flota española del tesoro: once barcos cargados de plata.",
+   "ini": 45.677,
+   "fin": 53.2,
+   "palabras": [
+    {
+     "p": "Este",
+     "ini": 45.677,
+     "fin": 45.99
+    },
+    {
+     "p": "verano,",
+     "ini": 46.025,
+     "fin": 46.571
+    },
+    {
+     "p": "un",
+     "ini": 46.78,
+     "fin": 46.884
+    },
+    {
+     "p": "huracán",
+     "ini": 46.931,
+     "fin": 47.384
+    },
+    {
+     "p": "ha",
+     "ini": 47.418,
+     "fin": 47.477
+    },
+    {
+     "p": "hundido",
+     "ini": 47.5,
+     "fin": 47.883
+    },
+    {
+     "p": "frente",
+     "ini": 47.941,
+     "fin": 48.173
+    },
+    {
+     "p": "a",
+     "ini": 48.196,
+     "fin": 48.22
+    },
+    {
+     "p": "Florida",
+     "ini": 48.254,
+     "fin": 48.742
+    },
+    {
+     "p": "la",
+     "ini": 48.916,
+     "fin": 49.044
+    },
+    {
+     "p": "flota",
+     "ini": 49.114,
+     "fin": 49.381
+    },
+    {
+     "p": "española",
+     "ini": 49.404,
+     "fin": 49.822
+    },
+    {
+     "p": "del",
+     "ini": 49.857,
+     "fin": 49.949
+    },
+    {
+     "p": "tesoro:",
+     "ini": 50.008,
+     "fin": 50.565
+    },
+    {
+     "p": "once",
+     "ini": 51.006,
+     "fin": 51.401
+    },
+    {
+     "p": "barcos",
+     "ini": 51.459,
+     "fin": 51.83
+    },
+    {
+     "p": "cargados",
+     "ini": 51.888,
+     "fin": 52.295
+    },
+    {
+     "p": "de",
+     "ini": 52.33,
+     "fin": 52.388
+    },
+    {
+     "p": "plata.",
+     "ini": 52.434,
+     "fin": 53.2
+    }
+   ]
+  },
+  {
+   "escena": "saqueo",
+   "texto": "Y los piratas acuden a robar lo que los españoles intentan rescatar del mar.",
+   "ini": 54.3,
+   "fin": 59.13,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 54.3,
+     "fin": 54.381
+    },
+    {
+     "p": "los",
+     "ini": 54.463,
+     "fin": 54.579
+    },
+    {
+     "p": "piratas",
+     "ini": 54.637,
+     "fin": 55.031
+    },
+    {
+     "p": "acuden",
+     "ini": 55.089,
+     "fin": 55.426
+    },
+    {
+     "p": "a",
+     "ini": 55.484,
+     "fin": 55.507
+    },
+    {
+     "p": "robar",
+     "ini": 55.565,
+     "fin": 55.914
+    },
+    {
+     "p": "lo",
+     "ini": 56.03,
+     "fin": 56.158
+    },
+    {
+     "p": "que",
+     "ini": 56.204,
+     "fin": 56.285
+    },
+    {
+     "p": "los",
+     "ini": 56.332,
+     "fin": 56.459
+    },
+    {
+     "p": "españoles",
+     "ini": 56.518,
+     "fin": 57.028
+    },
+    {
+     "p": "intentan",
+     "ini": 57.11,
+     "fin": 57.528
+    },
+    {
+     "p": "rescatar",
+     "ini": 57.597,
+     "fin": 58.004
+    },
+    {
+     "p": "del",
+     "ini": 58.062,
+     "fin": 58.166
+    },
+    {
+     "p": "mar.",
+     "ini": 58.224,
+     "fin": 59.13
+    }
+   ]
+  },
+  {
+   "escena": "saqueo",
+   "texto": "La edad de oro de la piratería acaba de empezar... y tú estás en primera fila.",
+   "ini": 59.48,
+   "fin": 64.821,
+   "palabras": [
+    {
+     "p": "La",
+     "ini": 59.48,
+     "fin": 59.643
+    },
+    {
+     "p": "edad",
+     "ini": 59.666,
+     "fin": 59.944
+    },
+    {
+     "p": "de",
+     "ini": 59.991,
+     "fin": 60.084
+    },
+    {
+     "p": "oro",
+     "ini": 60.2,
+     "fin": 60.397
+    },
+    {
+     "p": "de",
+     "ini": 60.444,
+     "fin": 60.502
+    },
+    {
+     "p": "la",
+     "ini": 60.548,
+     "fin": 60.618
+    },
+    {
+     "p": "piratería",
+     "ini": 60.664,
+     "fin": 61.303
+    },
+    {
+     "p": "acaba",
+     "ini": 61.326,
+     "fin": 61.628
+    },
+    {
+     "p": "de",
+     "ini": 61.663,
+     "fin": 61.709
+    },
+    {
+     "p": "empezar…",
+     "ini": 61.732,
+     "fin": 62.429
+    },
+    {
+     "p": "y",
+     "ini": 62.87,
+     "fin": 62.963
+    },
+    {
+     "p": "tú",
+     "ini": 63.079,
+     "fin": 63.207
+    },
+    {
+     "p": "estás",
+     "ini": 63.276,
+     "fin": 63.625
+    },
+    {
+     "p": "en",
+     "ini": 63.694,
+     "fin": 63.752
+    },
+    {
+     "p": "primera",
+     "ini": 63.799,
+     "fin": 64.124
+    },
+    {
+     "p": "fila.",
+     "ini": 64.182,
+     "fin": 64.821
+    }
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "",
+   "ini": 65.92077097505668,
+   "fin": 69.92077097505668,
+   "palabras": []
+  }
+ ]
+}
